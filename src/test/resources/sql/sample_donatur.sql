@@ -1,2 +1,20 @@
 insert into donatur (username, fullname, email, mobile_phone) values
-('d001', 'Donatur 001', 'd001@yopmail.com', '081234567899');
+('d001', 'Donatur 001', 'd001@yopmail.com', '081234567891'),
+('d002', 'Donatur 002', 'd002@yopmail.com', '081234567892'),
+('d003', 'Donatur 003', 'd003@yopmail.com', '081234567893'),
+('d004', 'Donatur 004', 'd004@yopmail.com', '081234567894'),
+('d005', 'Donatur 005', 'd005@yopmail.com', '081234567895'),
+('d006', 'Donatur 006', 'd006@yopmail.com', '081234567896'),
+('d007', 'Donatur 007', 'd007@yopmail.com', '081234567897'),
+('d008', 'Donatur 008', 'd008@yopmail.com', '081234567898'),
+('d009', 'Donatur 009', 'd009@yopmail.com', '081234567899'),
+('d011', 'Donatur 011', 'd011@yopmail.com', '081234567881'),
+('d012', 'Donatur 012', 'd012@yopmail.com', '081234567882'),
+('d013', 'Donatur 013', 'd013@yopmail.com', '081234567883'),
+('d014', 'Donatur 014', 'd014@yopmail.com', '081234567884'),
+('d015', 'Donatur 015', 'd015@yopmail.com', '081234567885'),
+('d016', 'Donatur 016', 'd016@yopmail.com', '081234567886'),
+('d017', 'Donatur 017', 'd017@yopmail.com', '081234567887'),
+('d018', 'Donatur 018', 'd018@yopmail.com', '081234567888'),
+('d019', 'Donatur 019', 'd019@yopmail.com', '081234567889')
+;
