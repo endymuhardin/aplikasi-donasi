@@ -16,11 +16,11 @@
             </tr>
         </thead>
         <tbody>
-            <tr>
-                <td>username</td>
-                <td>email</td>
-                <td>08123456789</td>
-                <td>Bogor Barat</td>
+            <tr th:each="d : ${donatur.content}">
+                <td th:text="${d.username}">username</td>
+                <td th:text="${d.email}">email</td>
+                <td th:text="${d.mobilePhone}">08123456789</td>
+                <td th:text="${d.address}">Bogor Barat</td>
             </tr>
         </tbody>
     </table>
