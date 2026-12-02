@@ -1,31 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" layout:decorate="~{layout}">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Donatur</title>
 </head>
-<body>
-    <table border="1"> <!-- html tag / html element -->
-        <thead>
-            <tr>
-                <th>Nama Lengkap</th>
-                <th>Email</th>
-                <th>Handphone</th>
-                <th>Alamat</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr th:each="d : ${donatur.content}">
-                <td th:text="${d.username}">username</td>
-                <td th:text="${d.email}">email</td>
-                <td th:text="${d.mobilePhone}">08123456789</td>
-                <td th:text="${d.address}">Bogor Barat</td>
-            </tr>
-        </tbody>
-    </table>
 
-    Jumlah data = <span th:text="${donatur.totalElements}">18</span>
+<body>
+
+    <section layout:fragment="content">
+
+
+        <!-- Judul Halaman Dinamis -->
+        <div>
+            <h1 id="page-title" class="text-2xl font-bold tracking-tight text-slate-900">Donatur</h1>
+            <p id="page-subtitle" class="text-sm text-slate-500 mt-1">
+                Data donatur
+            </p>
+        </div>
+
+        <!-- Kartu Tabel Data Sederhana -->
+        <section class="bg-white rounded-2xl border border-slate-200/80 shadow-2xs overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr
+                            class="bg-slate-50 border-b border-slate-200/80 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                            <th class="py-3.5 px-5">Nama Lengkap</th>
+                            <th class="py-3.5 px-4">Email</th>
+                            <th class="py-3.5 px-4">No. Handphone</th>
+                            <th class="py-3.5 px-4">Alamat</th>
+                            <th class="py-3.5 px-5 text-right">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="data-table-body" class="divide-y divide-slate-100 text-sm">
+                        <tr th:each="d : ${donatur.content}" class="hover:bg-slate-50/80 transition-colors">
+                            <td th:text="${d.fullname}" class="py-3.5 px-5 font-medium text-slate-900">Redesain Portal
+                                E-Commerce</td>
+                            <td th:text="${d.email}" class="py-3.5 px-4 text-slate-600">Pengembangan Web</td>
+                            <td th:text="${d.mobilePhone}" class="py-3.5 px-4 text-slate-600">Raka Wijaya</td>
+                            <td th:text="${d.address}" class="py-3.5 px-4">
+                                02 Des 2026
+                            </td>
+                            <td class="py-3.5 px-5 text-right whitespace-nowrap">
+                                <a th:href="@{/donatur/{id}/detail(id=${d.id})}"
+                                    onclick="event.preventDefault(); showToast('Membuka detail: Redesain Portal E-Commerce')"
+                                    class="text-xs font-semibold text-indigo-600 hover:text-indigo-800">
+                                    Detail
+                                </a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pesan Kosong Saat Pencarian Tidak Ditemukan -->
+            <div id="empty-state" class="hidden py-10 px-4 text-center text-sm text-slate-500">
+                Tidak ada data yang cocok dengan kata kunci pencarian Anda.
+            </div>
+        </section>
+
+    </section>
 
 </body>
+
 </html>

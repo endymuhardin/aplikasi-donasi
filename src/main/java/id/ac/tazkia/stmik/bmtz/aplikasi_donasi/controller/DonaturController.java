@@ -23,4 +23,9 @@ public class DonaturController {
         Page<Donatur> dataDonatur = donaturRepository.findAll(page);
         data.addAttribute("donatur", dataDonatur);
     }
+
+    @GetMapping ("/donatur/form")
+    public void tampilkanFormInputDonatur(){
+        
+    }
 }
