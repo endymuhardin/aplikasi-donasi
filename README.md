@@ -7,6 +7,7 @@ Demo membuat aplikasi donasi untuk mata kuliah sistem informasi web.
 * Java 25
 * Maven
 * Spring Boot
+* Thymeleaf
 * Flyway
 * PostgreSQL 18
 * Docker
