@@ -1,0 +1,11 @@
+services:
+  db-donasi:
+    image: postgres:18-alpine
+    volumes:
+      - ./db-donasi:/var/lib/postgresql/18/docker
+    environment:
+      POSTGRES_DB: donasidb
+      POSTGRES_USER: donasi
+      POSTGRES_PASSWORD: donasi123
+    ports:
+      - 35432:5432
