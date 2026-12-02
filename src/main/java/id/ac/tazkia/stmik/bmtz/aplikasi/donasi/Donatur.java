@@ -1,4 +1,4 @@
-package id.ac.tazkia.stmik.bmtz.aplikasi_donasi.entity;
+package id.ac.tazkia.stmik.bmtz.aplikasi.donasi;
 
 import java.util.UUID;
 
