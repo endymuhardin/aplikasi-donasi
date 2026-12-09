@@ -1,17 +1,79 @@
 <!DOCTYPE html>
-<html lang="id"
-      xmlns:th="http://www.thymeleaf.org"
-      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-      layout:decorate="~{layout}">
+<html lang="id" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+    layout:decorate="~{layout}">
+
 <head>
     <title>Input Donatur</title>
 </head>
+
 <body>
 
     <main layout:fragment="content">
-        <h1 class="text-2xl font-bold">Input Donatur</h1>
-        <p class="mb-6 text-slate-500">Input data donatur.</p>
+
+        <div class="max-w-lg mx-auto mt-10 p-6 bg-white rounded-lg shadow-md border border-gray-200">
+            <h2 class="text-xl font-semibold text-gray-800 mb-6">Input Donatur</h2>
+
+            <form action="#" method="POST" class="space-y-4">
+                <!-- Username -->
+                <div>
+                    <label for="username" class="block text-sm font-medium text-gray-700 mb-1">
+                        Username
+                    </label>
+                    <input type="text" id="username" name="username" required placeholder="johndoe"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm" />
+                </div>
+
+                <!-- Full Name -->
+                <div>
+                    <label for="fullname" class="block text-sm font-medium text-gray-700 mb-1">
+                        Full Name
+                    </label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="John Doe"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm" />
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">
+                        Email
+                    </label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm" />
+                </div>
+
+                <!-- Mobile Phone -->
+                <div>
+                    <label for="mobilePhone" class="block text-sm font-medium text-gray-700 mb-1">
+                        Mobile Phone
+                    </label>
+                    <input type="tel" id="mobilePhone" name="mobilePhone" required placeholder="081234567890"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm" />
+                </div>
+
+                <!-- Address -->
+                <div>
+                    <label for="address" class="block text-sm font-medium text-gray-700 mb-1">
+                        Address
+                    </label>
+                    <textarea id="address" name="address" rows="3" required placeholder="Jl. Contoh No. 123, Kota..."
+                        class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm"></textarea>
+                </div>
+
+                <!-- Submit & Reset Button -->
+                <div class="pt-2 flex items-center justify-end space-x-3">
+                    <button type="reset"
+                        class="px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                        Reset
+                    </button>
+                    <button type="submit"
+                        class="px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                        Simpan
+                    </button>
+                </div>
+            </form>
+        </div>
     </main>
 
 </body>
+
 </html>

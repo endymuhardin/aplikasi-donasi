@@ -26,7 +26,7 @@
                 <tr class="hover:bg-slate-50" th:each="d : ${donatur.content}">
                     <td class="px-4 py-3" th:text="${d.fullname}">Nama Donatur</td>
                     <td class="px-4 py-3" th:text="${d.email}">donatur@example.com</td>
-                    <td class="px-4 py-3" th:text="${d.mobilePhone}">08123456789</td>
+                    <td class="px-4 py-3 font-mono" th:text="${d.mobilePhone}">08123456789</td>
                     <td class="px-4 py-3" th:text="${d.address}">Alamat donatur</td>
                     <td class="px-4 py-3">
                         <a class="text-indigo-600 hover:underline" th:href="@{/donasi/donatur/{id}/detail(id=${d.id})}">Detail</a>
