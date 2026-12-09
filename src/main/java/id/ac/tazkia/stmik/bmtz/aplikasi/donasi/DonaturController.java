@@ -33,7 +33,7 @@ public class DonaturController {
     }
 
     @PostMapping ("/donasi/donatur/form")
-    public void simpanFormInputDonatur(@ModelAttribute @Valid Donatur d, BindingResult errors){
+    public String simpanFormInputDonatur(@ModelAttribute @Valid Donatur d, BindingResult errors){
         log.debug("Menjalankan method simpanFormInputDonatur");
         log.debug("Username : {}", d.getUsername());
 
@@ -44,6 +44,12 @@ public class DonaturController {
                 log.debug("Field : {}, Error : {}", 
                 e.getField() , e.getDefaultMessage());
             }
+
+            return "/donasi/donatur/form";
         }
+
+        log.debug("Tidak ada validasi error");
+        donaturRepository.save(d);
+        return "redirect:list";
     }
 }
