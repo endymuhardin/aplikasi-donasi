@@ -5,7 +5,10 @@ import java.util.UUID;
 
 import org.hibernate.annotations.UuidGenerator;
 
+import id.ac.tazkia.stmik.bmtz.aplikasi.common.JenisKelamin;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import jakarta.validation.constraints.Email;
@@ -32,6 +35,9 @@ public class Donatur {
 
     @Past
     private LocalDate birthdate;
+
+    @Enumerated(EnumType.STRING)
+    private JenisKelamin jenisKelamin;
     
     private String address;
 
