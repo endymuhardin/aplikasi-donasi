@@ -38,6 +38,7 @@ public class DonaturController {
         log.debug("Username : {}", d.getUsername());
 
         log.debug("Ada error validasi : {}", errors.hasErrors());
+        log.debug("Jumlah error validasi : {}", errors.getFieldErrorCount());
         if(errors.hasErrors()){
             for(FieldError e : errors.getFieldErrors()){
                 log.debug("Field : {}, Error : {}", 
