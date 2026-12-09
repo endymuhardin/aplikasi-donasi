@@ -1,0 +1,1 @@
+alter table donatur add column birthdate date;
